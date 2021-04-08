@@ -4,7 +4,7 @@
 
 ### **Hoe ging de test**
 
-De test verliep redelijk soepel. We begonnen de test met een korte kennismaking met Roger, alle informatie rondom Roger is terug te vinden in mijn [User Scenario](link). Tijdens de kennismaking hebben we voornamelijk de vragen uit het [testplan](#testplan) voorgelegd. Roger heeft inmiddels al 10 jaar last van een netvliesprobleem, waardoor hij met zijn rechter oog nog 80% zicht had, en met zijn linker slechts 10%. Het type probleem waar Roger last van heeft heet macula degenaratie.
+De test verliep redelijk soepel. We begonnen de test met een korte kennismaking met Roger, alle informatie rondom Roger is terug te vinden in mijn [User Scenario](https://github.com/joordy/human-centered-design-2021/wiki/User-Scenario). Tijdens de kennismaking hebben we voornamelijk de vragen uit het [testplan](#testplan) voorgelegd. Roger heeft inmiddels al 10 jaar last van een netvliesprobleem, waardoor hij met zijn rechter oog nog 80% zicht had, en met zijn linker slechts 10%. Het type probleem waar Roger last van heeft heet macula degenaratie.
 
 Sinds kort is Roger volledig arbeidsongeschikt binnen zijn werkveld. Eind maart heeft hij zijn functie als Adviseur Duurzame Energie bij de rijksoverheid naast zich neergelegd. Doordat zijn visuele beperking steeds groter wordt, is hij genoodzaakt om hier maatregelen mee te nemen.
 

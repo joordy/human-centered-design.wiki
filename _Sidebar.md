@@ -1,6 +1,7 @@
 ## Overview
 
 1. [User Scenario](https://github.com/joordy/human-centered-design-2021/wiki/User-Scenario)
+2. [Exclusive Design](https://github.com/joordy/human-centered-design-2021/wiki/Exclusive-design)
 
 ## Test verslagen
 

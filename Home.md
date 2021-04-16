@@ -1,6 +1,6 @@
-Welcome to the human-centered-design-2021 wiki!
+Welcome to my Human Centered Design wiki!
 
-# Vragen voor Roger Rogelli
+# Vragen voor Roger Ravelli
 
 - Wat wil je bereiken
 - Willekeurige websites laten testen, welke aansluiten op het gebied van duurzame energie?

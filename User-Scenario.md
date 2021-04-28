@@ -1,6 +1,4 @@
-# User Scenario
-
-## Wie is Roger Ravelli?=
+## Wie is Roger Ravelli?
 
 <div style="float: right">
 

@@ -20,7 +20,7 @@ Ontwerpen / ontwikkelen voor een gebruiker met een handicap was voor mij tot op 
 
 
 ---
----
+
 # Toegepaste Exclusive Design Principles
 
 ### Study situation

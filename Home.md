@@ -1,23 +1,22 @@
-Welcome to my Human Centered Design wiki!
+# Human Centred Design 
 
-# Vragen voor Roger Ravelli
+In deze wiki staat alle informatie omtrent de uitgevoerde user testen met Roger Ravelli. Ook de User Scenario. Exclusive Design Principles en de toepassing hiervan staan uitgelegd. 
 
-- Wat wil je bereiken
-- Willekeurige websites laten testen, welke aansluiten op het gebied van duurzame energie?
-- Hoe wordt een dataviz bekeken?
-- Wat zijn belangrijke punten voor jou, als minder valide persoon? Denk hierbij aan:
-  - Contrast
-  - Consistentie
-  - Goede Copycat (duidelijke uitleg)
-  - Screenreader ter ondersteuning, niet als leidraad.
-- Wat is je huidige ervaring met HTML tabellen?
-- Hoe vind je een HTML tabel in samenwerking met een screen reader?
-- Hoe bestuur je een computer?
-  - Screenreader
-  - Keyboard
+## Inhoud
 
-# Remote testen, how?
+### Overview
 
-# How To:
+1. [Case](https://github.com/joordy/human-centered-design-2021/wiki/Case)
+2. [Exclusive Design](https://github.com/joordy/human-centered-design-2021/wiki/Exclusive-design)
+3. [User Scenario](https://github.com/joordy/human-centered-design-2021/wiki/User-Scenario)
+<!-- 4. [Leerdoelen](https://github.com/joordy/human-centered-design-2021/wiki/Leerdoelen) -->
 
-## Enable screen readers on website
+### Test verslagen
+
+1. [Testverslag 1](https://github.com/joordy/human-centered-design-2021/wiki/Testverslag-Week-1)
+2. [Testverslag 2](https://github.com/joordy/human-centered-design-2021/wiki/Testverslag-Week-2)
+3. [Testverslag 3](https://github.com/joordy/human-centered-design-2021/wiki/Testverslag-Week-3)
+
+### Reflectie 
+
+1. [Reflectie](https://github.com/joordy/human-centered-design-2021/wiki/Reflectie)

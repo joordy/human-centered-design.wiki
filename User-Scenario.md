@@ -2,14 +2,9 @@
 
 ## Wie is Roger Ravelli?
 
-<section style="display: grid; grid-template-columns: 1fr 3fr; grid-gap: 2em">
-
-<article>
 
 ![Roger Ravelli](https://user-images.githubusercontent.com/48051912/114681830-d09d3a00-9d0e-11eb-905c-cc6a41f5e214.jpeg)
 
-</article>
-<article>
 
 ### Roger Ravelli
 
@@ -19,9 +14,6 @@
 
 #### Voormalig Adviseur Duurzame Energie
 
-</article>
-
-</section>
 
 Roger is sinds een jaar of 10 geleden langzaam aan blind aan het worden. Het gaat hier om een netvlies probleem, waardoor hij met zijn rechter oog nog 80% zicht heeft, en met zijn linker slechts 10/20% zicht. Het type probleem waar Roger last van heeft heet macula degenaratie.
 

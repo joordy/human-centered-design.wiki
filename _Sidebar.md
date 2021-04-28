@@ -12,4 +12,5 @@
 
 ## Reflectie 
 
-1. [Reflectie](https://github.com/joordy/human-centered-design-2021/wiki/Reflectie)
+1. [Leerdoelen](https://github.com/joordy/human-centered-design-2021/wiki/Leerdoelen)
+2. [Conclusie](https://github.com/joordy/human-centered-design-2021/wiki/Conclusie)

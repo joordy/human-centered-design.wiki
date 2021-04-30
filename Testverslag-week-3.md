@@ -54,3 +54,15 @@ Voor de uiteindelijke versie ga ik concept A verder uitwerken. Wel zijn er versc
 - Ervoor zorgen dat de button-knoppen een betere focus state hebben qua zichtbaarheid door een felle kleur toe te voegen.
 - Pauzeer/Play knop beter uitwerken in Javascript.
 - Toevoegen van "nonsense" voor Roger.
+
+---
+
+## **Geteste versie**
+
+### **Versie A**
+
+![Screen Shot 2021-04-30 at 08 59 03](https://user-images.githubusercontent.com/48051912/116659773-646b3900-a992-11eb-86ab-918dcf5af122.png)
+
+### **Versie B**
+
+![Screen Shot 2021-04-30 at 08 59 07](https://user-images.githubusercontent.com/48051912/116659777-6503cf80-a992-11eb-9995-bd48d09f2f2b.png)

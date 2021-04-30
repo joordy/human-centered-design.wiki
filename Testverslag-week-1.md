@@ -80,3 +80,8 @@ Ik wil de gebruiker verschillende buttons laten indrukken, met behulp van toetse
 
 De screenreader van de gebruiker zal voornamelijk de buttons lezen, waardoor Roger weet dat hij hier iets mee moet gaan doen. Op deze manier is er een interactie tussen Roger en de website mogelijk.
 
+---
+
+## **Geteste versie**
+
+![Screen Shot 2021-04-30 at 08 58 38](https://user-images.githubusercontent.com/48051912/116659767-633a0c00-a992-11eb-888f-369aff0ec4a3.png)

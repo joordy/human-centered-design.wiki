@@ -56,3 +56,9 @@ De focus van de website moet op links liggen. Het rechter oog van Roger heeft mo
 - Toevoegen van Interpunctie, met onder meer leestekens
 - Meer schema's
 - Uitleg/Introductie bovenaan, hoe werkt de website en wat kan je er mee?
+
+---
+
+## **Geteste versie**
+
+![Screen Shot 2021-04-30 at 08 58 54](https://user-images.githubusercontent.com/48051912/116659771-63d2a280-a992-11eb-905e-6828805b1d86.png)
